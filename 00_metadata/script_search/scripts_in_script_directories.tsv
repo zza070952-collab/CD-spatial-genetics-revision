@@ -1,0 +1,35 @@
+### DIR: /home/asset/IBD/adult_gsmap_official_run/07_scripts
+2026-06-04 21:04	947	/home/asset/IBD/adult_gsmap_official_run/07_scripts/00_setup_gsmap_env.sh
+2026-06-04 21:09	651	/home/asset/IBD/adult_gsmap_official_run/07_scripts/01_download_gsmap_resource.sh
+2026-06-04 21:11	5008	/home/asset/IBD/adult_gsmap_official_run/07_scripts/02_prepare_SCP2959_one_sample_h5ad.sh
+2026-06-04 21:25	5414	/home/asset/IBD/adult_gsmap_official_run/07_scripts/02_prepare_SCP2959_one_sample_h5ad_v2.sh
+2026-06-04 21:26	3210	/home/asset/IBD/adult_gsmap_official_run/07_scripts/03_prepare_CD_sumstats_v2.sh
+2026-06-04 21:28	1337	/home/asset/IBD/adult_gsmap_official_run/07_scripts/04_run_SCP2959_CD_gsmap_pilot_v2.sh
+2026-06-04 22:20	1100	/home/asset/IBD/adult_gsmap_official_run/07_scripts/05_run_SCP2959_CD_gsmap_pilot_region.sh
+2026-06-04 22:40	9006	/home/asset/IBD/adult_gsmap_official_run/07_scripts/06_prepare_all_SCP2959_h5ad_and_run_cluster_batch.sh
+2026-06-04 22:42	5269	/home/asset/IBD/adult_gsmap_official_run/07_scripts/07_run_all_SCP2959_region_batch.sh
+2026-06-05 15:37	2361	/home/asset/IBD/adult_gsmap_official_run/07_scripts/08_recollect_SCP2959_cluster_results.py
+2026-06-05 16:13	664	/home/asset/IBD/adult_gsmap_official_run/07_scripts/08_rerun_missing_cluster_V10A14-143_A.sh
+2026-06-05 20:33	4786	/home/asset/IBD/adult_gsmap_official_run/07_scripts/09_SCP2959_all_h5ad_CD_barrier_module_score.py
+2026-06-05 20:41	8479	/home/asset/IBD/adult_gsmap_official_run/07_scripts/10_plot_SCP2959_CD_adult_validation_Figure5.R
+2026-06-05 20:46	9702	/home/asset/IBD/adult_gsmap_official_run/07_scripts/10_plot_SCP2959_CD_adult_validation_Figure6.R
+2026-06-05 20:53	14313	/home/asset/IBD/adult_gsmap_official_run/07_scripts/11_plot_SCP2959_CD_adult_validation_Figure6_v2.R
+2026-06-05 20:58	9783	/home/asset/IBD/adult_gsmap_official_run/07_scripts/12_reassemble_SCP2959_CD_Figure6_v3.R
+2026-06-05 21:30	3887	/home/asset/IBD/adult_gsmap_official_run/07_scripts/13_make_Supplementary_Table_S4_SCP2959_adult_validation.py
+2026-06-05 21:37	3859	/home/asset/IBD/adult_gsmap_official_run/07_scripts/14_plot_SuppFigS1_all20_SCP2959_barrier_spatial_maps.R
+2026-06-05 21:40	10747	/home/asset/IBD/adult_gsmap_official_run/07_scripts/15_make_Figure7_qPCR_and_SuppTableS5.R
+2026-06-05 21:49	4916	/home/asset/IBD/adult_gsmap_official_run/07_scripts/16_replot_Figure7_qPCR_v2_and_update_S5.R
+2026-06-05 21:54	6949	/home/asset/IBD/adult_gsmap_official_run/07_scripts/17_replot_Figure7_qPCR_v3_bar_dot_and_update_S5.R
+2026-06-05 22:11	7029	/home/asset/IBD/adult_gsmap_official_run/07_scripts/18_plot_revised_Figure1_workflow.R
+### DIR: /home/asset/IBD/adult_spatial_audit/02_SCP2959_CD_fibrosis/github_bundle/extracted_key/github/code
+### DIR: /home/asset/IBD/github/code
+### DIR: /home/asset/IBD/HESTA_gsmap_audit/07_scripts
+2026-06-05 16:06	1736	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/00_audit_HESTA_web_links.sh
+2026-06-05 16:08	2529	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/01_select_HESTA_candidates.py
+2026-06-05 16:15	810	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/03_spider_HESTA_candidate_files.sh
+2026-06-05 16:28	757	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/03_spider_HESTA_wholesection_candidates.sh
+2026-06-05 17:34	5305	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/02_inspect_HESTA_h5ad.py
+2026-06-05 17:38	1474	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/05_run_CS18_E1S2_HESTA_CD_gsmap_celltype.sh
+2026-06-05 17:38	2059	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/04_prepare_CS18_E1S2_HESTA_gsmap_input.sh
+2026-06-05 18:22	5126	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/06_prepare_IBD_UC_sumstats_for_HESTA.sh
+2026-06-05 18:45	1894	/home/asset/IBD/HESTA_gsmap_audit/07_scripts/07_run_CS18_E1S2_HESTA_IBD_UC_gsmap_celltype.sh
